@@ -227,7 +227,7 @@ h2.section-title {
     radial-gradient(ellipse at top, rgba(230, 57, 70, 0.14), transparent 60%),
     radial-gradient(ellipse at bottom right, rgba(27, 127, 58, 0.14), transparent 60%),
     /* hero photograph */
-    url('../images/hero-bg.jpg') center / cover no-repeat,
+    url('../images/hero-yard.jpg') center / cover no-repeat,
     var(--bg);
 }
 .hero::before {
